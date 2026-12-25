@@ -7,7 +7,7 @@ export const packages: Package[] = [
   { name: 'Professional Website', price: 24999, type: 'fixed', pages: 15, summary: 'Advanced content management and agreed business functionality.',
     features: ['Everything in Business','Admin dashboard for agreed content','Database-backed enquiry management','Manage selected website content'], login: 'Admin login', admin: 'Yes', database: 'Yes' },
   // price: null shows "Starting from ₹XX,XXX". Set a number when decided.
-  { name: 'Custom Website', price: null, type: 'starting', pages: null, summary: 'Websites and web applications tailored to your requirements.',
+  { name: 'Custom Website', price: 29999, type: 'starting', pages: null, summary: 'Websites and web applications tailored to your requirements.',
     features: ['Scope set by your requirements','Custom workflows and integrations'], login: 'Where required', admin: 'Where required', database: 'Where required' },
 ];
 export const pricingNotes = [
