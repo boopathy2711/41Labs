@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme { --color-palm:#3DD68C; --color-leaf:#3DD68C; --color-cream:#16241C; --color-husk:#4A6354; --color-paper:#F1F6F3; --color-ink:#0E1712;
+  --font-display: var(--f-head), sans-serif; --font-sans: var(--f-body), sans-serif; }
+@layer base { html { scroll-behavior: smooth; scroll-padding-top: 5rem; } body { @apply overflow-x-hidden bg-ink font-sans text-paper; } h1,h2,h3 { @apply font-display font-bold tracking-tight; } :focus-visible { outline: 3px solid var(--color-leaf); outline-offset: 3px; } }
+@layer components { .wrap { @apply mx-auto w-full max-w-6xl px-5; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[#2FB565] to-[#17603A] px-7 py-3.5 font-semibold text-white ring-1 ring-white/20 hover:brightness-110; } .glass { @apply rounded-2xl border border-white/15 bg-white/5 backdrop-blur; }
+  .shine { @apply bg-gradient-to-r from-white via-white/80 to-white/30 bg-clip-text text-transparent; }
+  .shade { @apply absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/75 to-ink/40; } }
+@keyframes float { 50% { transform: translateY(-18px) rotate(3deg); } }
+@media (prefers-reduced-motion: no-preference) { .float { animation: float 7s ease-in-out infinite; } }
